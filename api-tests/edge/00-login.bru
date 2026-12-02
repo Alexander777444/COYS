@@ -12,16 +12,16 @@ post {
 
 body:json {
   {
-    "username": "{{username}}",
-    "password": "{{password}}"
+    "username": "coys",
+    "password": "clave_super_secreta-2026"
   }
-}
-
-script:post-response {
-  bru.setVar("token", res.body.token);
 }
 
 assert {
   res.status: eq 200
   res.body.tokenType: eq Bearer
+}
+
+script:post-response {
+  bru.setVar("token", res.body.token);
 }

@@ -5,13 +5,13 @@ meta {
 }
 
 get {
-  url: {{baseUrl}}/api/v1/projects
+  url: http://localhost:3000/api/v1/projects
   body: none
   auth: bearer
 }
 
 auth:bearer {
-  token: not-a-real-token
+  token: not-token-real
 }
 
 assert {
